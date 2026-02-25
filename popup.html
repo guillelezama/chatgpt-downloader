@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChatGPT Downloader</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      width: 280px;
+      padding: 20px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #fff;
+      color: #1a1a1a;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    header img {
+      width: 28px;
+      height: 28px;
+    }
+
+    header h1 {
+      font-size: 15px;
+      font-weight: 600;
+    }
+
+    #downloadBtn {
+      width: 100%;
+      padding: 10px 14px;
+      background: #10a37f;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    #downloadBtn:hover:not(:disabled) { background: #0d8f6f; }
+    #downloadBtn:disabled { background: #9ad4c4; cursor: not-allowed; }
+
+    #status {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #555;
+      min-height: 18px;
+      line-height: 1.4;
+    }
+
+    #status.error   { color: #c0392b; }
+    #status.success { color: #0d8f6f; }
+    #status.warn    { color: #b7791f; }
+
+    footer {
+      margin-top: 16px;
+      font-size: 11px;
+      color: #aaa;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" />
+    <h1>ChatGPT Downloader</h1>
+  </header>
+
+  <button id="downloadBtn">Download Conversation</button>
+  <p id="status"></p>
+
+  <footer>Downloads the active ChatGPT chat as JSON</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
